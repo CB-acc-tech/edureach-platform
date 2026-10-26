@@ -8,6 +8,8 @@ services:
     startCommand: npm run start
     autoDeploy: true
     envVars:
+      - key: NODE_VERSION
+        value: 24.16.0
       - key: MONGODB_URI
         sync: false
       - key: GOOGLE_API_KEY
